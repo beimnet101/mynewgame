@@ -1,0 +1,9 @@
+.App {
+  text-align: center;
+}
+
+h1 {
+  font-family: 'Arial', sans-serif;
+  color: #0f0;
+  text-shadow: 0 0 10px #0f0;
+}
