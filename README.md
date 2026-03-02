@@ -1,0 +1,2 @@
+# mynewgame
+my game 
